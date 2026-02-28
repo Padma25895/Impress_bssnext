@@ -1,0 +1,11 @@
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+}
+
+/* Prevent the header mega-menu from overlaying the entire page */
+.header-area.header-2 .navbar-wrapper ul li .mega-menu {
+  background: transparent !important;
+  height: auto !important;
+}
