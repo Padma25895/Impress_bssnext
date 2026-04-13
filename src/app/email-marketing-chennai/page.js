@@ -20,7 +20,7 @@ const emailmarketing = () => {
                             <p>
                             Email marketing is still an effective way of promoting a new offer, feature, sale or event and if done the right way, can get a business a lot of solid leads and inquiries.
                         </p>
-                            <a href="contact.html" className="theme-btn">Book an appointment now</a>
+                            <a href="/contact" className="theme-btn">Book an appointment now</a>
                         </div>
                     </div>
                 </div>
@@ -178,7 +178,7 @@ const emailmarketing = () => {
                             you as well. We have been working with Indian as well as foreign clients and have impressed
                             them with our work. Contact us and become our client. We are just a few clicks away.</p>
                     </div>
-                    <a href="contact.html" className="theme-btn">Book an appointment now</a>
+                    <a href="/contact" className="theme-btn">Book an appointment now</a>
 
                 </div>
             </div>

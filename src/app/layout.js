@@ -25,8 +25,8 @@ export const metadata = {
   title: 'Impressbss',
   description: 'Website designing company in chennai',
   icons: {
-    icon: '/assets/imgs/logo.png',
-    apple: '/assets/imgs/logo.png',
+    icon: '/assets/imgs/favicon.png',
+    apple: '/assets/imgs/favicon.png',
   },
   manifest: '/manifest.json',
 };
@@ -37,18 +37,22 @@ export default function RootLayout({ children }) {
       <head>
         <link rel="stylesheet" href="/assets/css/bootstrap.min.css" />
         <link rel="stylesheet" href="/assets/css/owl.carousel.css" />
-        <link rel="stylesheet" href="/assets/css/owl.theme.default.css" />
+        {/* <link rel="stylesheet" href="/assets/css/owl.theme.default.css" /> */}
         <link rel="stylesheet" href="/assets/css/style.css" />
         <link rel="stylesheet" href="/assets/css/responsive.css" />
         <link rel="stylesheet" href="/assets/css/iconoir.css" />
         <link rel="stylesheet" href="/assets/css/swiper-bundle.min.css" />
         <link rel="stylesheet" href="/assets/css/jsvectormap.css" />
         <link rel="stylesheet" href="/assets/css/line-awesome.min.css" />
+        {/* <link rel="stylesheet" href="/assets/css/jsvectormap.min.css" /> */}
       </head>
       <body className={`${dmSans.variable} ${syne.variable} ${yantramanav.variable}`}>
         {children}
         <Script src="/assets/js/jquery-3.7.0.min.js" />
         <Script src="/assets/js/bootstrap.bundle.min.js" />
+        <Script src="/assets/js/swiper-bundle.min.jsx" />
+<Script src="https://cdn.jsdelivr.net/npm/jsvectormap" />
+<Script src="https://cdn.jsdelivr.net/npm/jsvectormap/dist/maps/world.js" />
         <Script src="/assets/js/gsap.min.js" />
         <Script src="/assets/js/Draggable.min.js" />
         <Script src="/assets/js/slideTobook.js" />

@@ -23,7 +23,7 @@ const smallbusinessdigitalmarketingstrategies = () => {
                                 customers. All kinds of customers are already on social media so you make it easy for
                                 them to contact you.
                             </p>
-                            <a href="contact.html" class="theme-btn">Book an appointment now</a>
+                            <a href="/contact" class="theme-btn">Book an appointment now</a>
                         </div>
                     </div>
                 </div>

@@ -10,7 +10,10 @@
   },
   "dependencies": {
     "bootstrap": "^5.3.8",
-    "mysql2": "^3.18.1",
+    "cookie": "^1.1.1",
+    "jose": "^6.2.0",
+    "jsonwebtoken": "^9.0.3",
+    "mysql2": "^3.18.2",
     "next": "16.1.6",
     "nodemailer": "^8.0.1",
     "react": "19.2.3",

@@ -30,7 +30,7 @@ const socialmedia = () => {
                   businesses do not have that kind of amenities, and these
                   businesses are greatly affected.
                 </p>
-                <a href="contact.html" class="theme-btn">
+                <a href="/contact" class="theme-btn">
                   Book an appointment now
                 </a>
               </div>

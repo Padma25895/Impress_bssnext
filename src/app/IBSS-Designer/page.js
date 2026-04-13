@@ -123,7 +123,7 @@ const ibssdesigner = () => {
                   <h1 className="section-title">The platforms we use:</h1>
                   <p>Contact us today to begin your journey!</p>
                 </div>
-                <a href="contact.html" className="theme-btn">
+                <a href="/contact" className="theme-btn">
                   Contact Us
                 </a>
               </div>

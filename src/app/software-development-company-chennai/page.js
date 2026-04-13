@@ -22,7 +22,7 @@ const pos = () => {
                                 anywhere in India, you see them billing on a touch screen monitor. That’s the machine on
                                 which Point of Sales (POS) software is installed.
                             </p>
-                            <a href="contact.html" class="theme-btn">Book an appointment now</a>
+                            <a href="/contact" class="theme-btn">Book an appointment now</a>
                         </div>
                     </div>
                 </div>
@@ -317,7 +317,7 @@ const pos = () => {
                             you as well. We have been working with Indian as well as foreign clients and have impressed
                             them with our work. Contact us and become our client. We are just a few clicks away.</p>
                     </div>
-                    <a href="contact.html" class="theme-btn">Book an appointment now</a>
+                    <a href="/contact" class="theme-btn">Book an appointment now</a>
 
                 </div>
             </div>

@@ -21,7 +21,7 @@ const webdeign = () => {
                             <p>
                                 IBSS provides a website design company in Chennai. The company has been operating as one of the best companies in the web industry for over 6 years. The main goal of IBSS is to provide better services to customers
                             </p>
-                            <a href="contact.html" class="theme-btn">Book an appointment now</a>
+                            <a href="/contact" class="theme-btn">Book an appointment now</a>
                         </div>
                     </div>
                 </div>

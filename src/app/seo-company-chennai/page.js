@@ -28,7 +28,7 @@ const seo = () => {
                   SEO techniques (Ethical SEO) are firmly followed to our
                   clients.
                 </p>
-                <a href="contact.html" className="theme-btn">
+                <a href="/contact" className="theme-btn">
                   Book an appointment now
                 </a>
               </div>

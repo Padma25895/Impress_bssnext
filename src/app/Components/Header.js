@@ -1,11 +1,13 @@
 "use client";
 import Link from 'next/link';
 import Image from 'next/image';
+import SocialSideLinks from "./SocialSideLinks";
 
 
 const Header = () => {
   return (
     <div>
+      <SocialSideLinks />
       <div className="header-bar">
         <div className="custom-container">
           <div className="header-bar-body d-flex align-items-center justify-content-between">
@@ -86,7 +88,7 @@ const Header = () => {
                     </ul>
                   </li>
                   <li className="mega-menu-item">
-                    <Link href="company.html">IT Solutions</Link>
+                    <Link href="/web-development-company-chennai">IT Solutions</Link>
                     <span className="dropdown-menu-item-icon">
                       <i className="las la-angle-down"></i>
                     </span>
@@ -256,7 +258,7 @@ const Header = () => {
 
                               <p>
                                 Promote your business with us ?{" "}
-                                <Link href="career.html">Contact Us</Link>
+                                <Link href="/contact">Contact Us</Link>
                               </p>
                             </div>
                           </div>

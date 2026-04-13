@@ -20,7 +20,7 @@ const ppc = () => {
                             <p>Search engine marketing (SEM) is a form of online marketing that involves the promotion of
                             websites by increasing their visibility in search engine result pages (SERPs) through
                             optimization and advertising; which is also known as paid search.</p>
-                            <a href="contact.html" className="theme-btn">Book an appointment now</a>
+                            <a href="/contact" className="theme-btn">Book an appointment now</a>
                         </div>
                     </div>
                 </div>
@@ -228,7 +228,7 @@ const ppc = () => {
                             you as well. We have been working with Indian as well as foreign clients and have impressed
                             them with our work. Contact us and become our client. We are just a few clicks away.</p>
                     </div>
-                    <a href="contact.html" className="theme-btn">Book an appointment now</a>
+                    <a href="/contact" className="theme-btn">Book an appointment now</a>
 
                 </div>
             </div>

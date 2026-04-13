@@ -56,6 +56,51 @@ body {
   font-weight: 400;
   overflow-x: hidden;
 }
+
+/* Floating Side Social Links */
+#social_side_links {
+  position: fixed;
+  right: 0;
+  top: 80%;
+  transform: translateY(-50%);
+  z-index: 9999;
+  padding: 0;
+  margin: 0;
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+#social_side_links li {
+  margin: 0;
+  padding: 0;
+}
+#social_side_links li a {
+  width: 46px;
+  height: 46px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #ffffff;
+  background: #111111;
+  border-radius: 12px 0px 0px 12px;
+  text-decoration: none;
+  box-shadow: 0 10px 30px rgb(0 0 0 / 25%);
+  transition: transform 0.2s ease, opacity 0.2s ease;
+}
+#social_side_links li a:hover {
+  transform: translateX(6px);
+}
+#social_side_links li a i {
+  font-size: 25px;
+  line-height: 1;
+}
+#social_side_links li a.whap {
+  background: #25d366;
+}
+#social_side_links li a.calli {
+  background: var(--primary_color);
+}
 img {
   max-width: 100%;
 }
@@ -2187,8 +2232,8 @@ img {
 
 /* Services */
 .service-area {
-  padding-top: 185px;
-  padding-bottom: 180px;
+  padding-top: 95px;
+  padding-bottom: 90px;
 }
 .overview-page .service-area {
   padding-top: 0;
@@ -2450,7 +2495,7 @@ img {
   justify-content: center;
 }
 .case-studio-area .case-studio .case-studio-tabs .nav-item {
-  margin: 0;
+  margin: 0 10px;
 }
 .case-studio-area .case-studio .case-studio-tabs .nav-item button {
   border: none;
@@ -3490,7 +3535,8 @@ img {
   width: 100% !important;
 }
 .testimonial-area .swiper {
-  max-width: 1262px;
+  max-width: 100%;
+  width: 100%;
 }
 .testimonial-area .testimonial-slider-wrap {
   position: relative;
@@ -4658,7 +4704,7 @@ img {
 }
 .sticky-news .news-content ul li {
   display: flex;
-  align-items: center;
+  align-items: baseline;
   font-size: 18px;
   line-height: 1.5;
   color: rgba(255, 255, 255, 0.7);
@@ -4776,14 +4822,29 @@ img {
   flex-wrap: nowrap;
   gap: 30px;
 }
+.newspagee .news-item-body ul {
+  display: block !important;
+  flex-wrap: nowrap;
+  gap: 30px;
+}
+.w-80{
+  width: 70% !important;
+}
+.w-20{
+  width: 30% !important;
+}
+.news-item .w-20 .news-item-body ul li {
+  margin-bottom: 20px !important;
+}
 .news-item .news-item-body ul li {
   font-size: 18px;
   line-height: 1.5;
   color: rgb(28 28 28 / 80%);
   display: flex;
   gap: 20px;
-  align-items: center;
+  align-items:baseline;
   min-width: 220px;
+  margin-bottom: 10px;
 }
 .news-item .news-item-body ul li i {
   width: 18px;
@@ -6699,7 +6760,7 @@ img {
   color: rgb(217 217 217 / 55%);
 }
 .footer-area .footer-top .left-content .subscribe-box {
-  margin-bottom: 50px;
+  margin-bottom: 35px;
 }
 .subscribe-form .alert-error {
   color: #f1f1f1;
@@ -6724,6 +6785,24 @@ img {
 }
 .footer-area .footer-top .left-content .footer-clients {
   gap: 50px;
+}
+.footer-area .footer-top .left-content .footer-clients a {
+  color: #ffffff;
+  font-size: 26px;
+  line-height: 1;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  opacity: 0.9;
+  transition: opacity 0.2s ease, transform 0.2s ease;
+}
+.footer-area .footer-top .left-content .footer-clients a:hover {
+  opacity: 1;
+  transform: translateY(-1px);
+}
+.footer-area .footer-top .left-content .footer-clients a .la {
+  font-size: 28px;
 }
 .footer-area .footer-top .left-content .footer-clients img {
   display: block;
@@ -6955,7 +7034,7 @@ img {
 }
 
 .footer-links {
-  width: 550px;
+  min-width: 620px;
 }
 
 .contact-area .contact-infos .contact-info:last-child {
@@ -6989,18 +7068,6 @@ img {
 
 .whitefont {
   color: #ffffff !important;
-}
-
-.swiper-button-prev {
-  left: 0 !important;
-  margin-left: 0 !important;
-  background: blue !important;
-}
-
-.swiper-button-next {
-  right: 0 !important;
-  margin-right: 0 !important;
-  background: blue !important;
 }
 
 @media (max-width: 991px) {
@@ -7336,7 +7403,7 @@ a:hover {
 
 .carousel {
   position: relative;
-  z-index: -1;
+  z-index: 1;
   top: -40px;
 }
 .header-area.header-2 .custom-container {
@@ -7562,4 +7629,16 @@ a:hover {
 }
 .careermar span{
   margin-right: 20px;
+}
+
+.testimonial-area .swiper-navigation-icon{
+  display: none;
+}
+
+.pd80{
+  padding: 80px 0px !important;
+}
+
+.mb15{
+  margin-bottom: 15px;
 }

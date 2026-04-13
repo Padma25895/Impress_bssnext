@@ -19,7 +19,7 @@ const webdevelopment = () => {
                             <h1 className="section-title fade-in">Website Developers In Chennai</h1>
                             <p>Are you willing to promote your business online? The first thing that comes into the mind
                                 is a “website”.</p>
-                            <a href="contact.html" className="theme-btn">Book an appointment now</a>
+                            <a href="/contact" className="theme-btn">Book an appointment now</a>
                         </div>
                     </div>
                 </div>
@@ -420,7 +420,7 @@ const webdevelopment = () => {
                         <h2>Are You Ready to Create Your Own Professional Website?</h2>
                         <p>impressbss as a professional web design company in chennai. Our leading website designer and best E-commerce developers to build and develop your business website. Our development team has estabilished collect all information about your Website. We have some suggestion to customer end and more ideas include into the Customer Website.</p>
                     </div>
-                    <a href="contact.html" className="theme-btn">Enquiry Now</a>
+                    <a href="/contact" className="theme-btn">Enquiry Now</a>
 
                 </div>
             </div>

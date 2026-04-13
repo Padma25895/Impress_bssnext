@@ -21,7 +21,7 @@ const domainhosting = () => {
                             <p>When you have decided to make your website live on the internet, the first thing to get
                                 into after developing the website is domain search and its registration, and then domain
                                 hosting.</p>
-                            <a href="contact.html" className="theme-btn">Book an appointment now</a>
+                            <a href="/contact" className="theme-btn">Book an appointment now</a>
                         </div>
                     </div>
                 </div>
@@ -343,7 +343,7 @@ const domainhosting = () => {
                             you as well. We have been working with Indian as well as foreign clients and have impressed
                             them with our work. Contact us and become our client. We are just a few clicks away.</p>
                     </div>
-                    <a href="contact.html" className="theme-btn">Book an appointment now</a>
+                    <a href="/contact" className="theme-btn">Book an appointment now</a>
 
                 </div>
             </div>

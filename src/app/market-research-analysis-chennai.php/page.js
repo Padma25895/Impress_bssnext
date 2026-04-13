@@ -21,7 +21,7 @@ const marketresearchanalysis = () => {
                             Very often the success or failure of a company is a direct result of an effective or not so effective marketing strategy.
                              Therefore, choosing a marketing strategy that fits the company product is of vital importance.
                         </p>
-                            <a href="contact.html" className="theme-btn">Book an appointment now</a>
+                            <a href="/contact" className="theme-btn">Book an appointment now</a>
                         </div>
                     </div>
                 </div>
@@ -225,7 +225,7 @@ const marketresearchanalysis = () => {
                             you as well. We have been working with Indian as well as foreign clients and have impressed
                             them with our work. Contact us and become our client. We are just a few clicks away.</p>
                     </div>
-                    <a href="contact.html" className="theme-btn">Book an appointment now</a>
+                    <a href="/contact" className="theme-btn">Book an appointment now</a>
 
                 </div>
             </div>

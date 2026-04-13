@@ -32,7 +32,7 @@ const printSolutionChennai = () => {
                   read the details in it. This is what makes print marketing
                   STANDOUT.
                 </p>
-                <a href="contact.html" className="theme-btn">
+                <a href="/contact" className="theme-btn">
                   Book an appointment now
                 </a>
               </div>
@@ -361,7 +361,7 @@ const printSolutionChennai = () => {
                 We are just a few clicks away.
               </p>
             </div>
-            <a href="contact.html" className="theme-btn">
+            <a href="/contact" className="theme-btn">
               Book an appointment now
             </a>
           </div>

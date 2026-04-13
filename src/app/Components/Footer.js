@@ -1,4 +1,5 @@
 import React from "react";
+import Link from 'next/link';
 
 const Footer = () => {
   return (
@@ -13,18 +14,26 @@ const Footer = () => {
           <div className="custom-container">
             <div className="custom-row align-items-end justify-content-between">
               <div className="left-content ">
-                <a href="/" className="logo footlogo">
+                <Link href="/" className="logo footlogo">
                   <img src="/assets/imgs/logo.png" alt="Logo" />
-                </a>
+                </Link>
                 <p>
                   We provide the expertise and support to <br />
                   propel your business forward.
                 </p>
                 <form
-                  action="https://wpriverthemes.com/HTML/synck/assets/mail/subscribe.php"
+                  action="/api/subscribe"
                   method="POST"
                   className="subscribe-form"
                 >
+                  <div className="input-row mb15">
+                    <div className="input-group alert-notification">
+                      <div
+                        id="alert-message-subscribe"
+                        className="alert-msg"
+                      ></div>
+                    </div>
+                  </div>
                   <div className="subscribe-box d-flex">
                     <input
                       type="email"
@@ -36,27 +45,37 @@ const Footer = () => {
                       Get Started
                     </button>
                   </div>
-                  <div className="input-row">
-                    <div className="input-group alert-notification">
-                      <div
-                        id="alert-message-subscribe"
-                        className="alert-msg"
-                      ></div>
-                    </div>
-                  </div>
                 </form>
                 <div className="footer-clients d-flex align-items-center">
                   <div className="footer-client-img">
-                    <img src="/assets/imgs/youtube.svg" alt="Youtube" />
+                    <a href="">
+                    <img src="/assets/imgs/youtube.svg" alt="Youtube" /></a>
                   </div>
                   <div className="footer-client-img">
-                    <img src="/assets/imgs/facebook.png" alt="webflow" />
+                    <a
+                      href="https://www.facebook.com/profile.php?id=100063803320508"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      aria-label="Facebook"
+                      title="Facebook"
+                    >
+                      <img src="/assets/imgs/facebook.png" alt="Facebook" />
+                    </a>
                   </div>
                   <div className="footer-client-img">
-                    <img src="/assets/imgs/insta.png" alt="upwork" />
+                    <a href="">
+                    <img src="/assets/imgs/insta.png" alt="upwork" /></a>
                   </div>
                   <div className="footer-client-img">
-                    <img src="/assets/imgs/twitter.png" alt="shopify" />
+                    <a
+                      href="https://x.com/RanjithImpress"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      aria-label="X"
+                      title="X"
+                    >
+                      <img src="/assets/imgs/twitter.png" alt="X" />
+                    </a>
                   </div>
                 </div>
               </div>
@@ -102,178 +121,113 @@ const Footer = () => {
             <div className="custom-row">
               <div className="footer-all-links-wrap1 justify-content-between d-flex">
                 <div className="footer-links">
-                  <h3>Services</h3>
-                  <ul>
+                 <h3>Services</h3>
+                 <ul>
                     <div className="row">
                       <div className="col-sm-6">
                         <li>
-                          <a href="service-details.html">Logo designing</a>
+                          <Link href="/web-development-company-chennai">Web development</Link>
                         </li>
                         <li>
-                          <a href="service-details.html">Domain Registration</a>
+                          <Link href="/domain-hosting-registration-chennai">Domain & Hosting registration</Link>
                         </li>
                         <li>
-                          <a href="service-details.html">
-                            Social Media marketing
-                          </a>
+                          <Link href="/software-development-company-chennai">POS Software</Link>
                         </li>
                         <li>
-                          <a href="service-details.html">Business Analysis </a>
+                          <Link href="/mobile-app-development-chennai">Mobile App Development</Link>
                         </li>
                         <li>
-                          <a href="service-details.html">Web Developement</a>
+                          <Link href="/web-design-services-in-chennai">Website design</Link>
+                        </li>
+                        <li>
+                          <Link href="/how-small-businesses-connect-with-customers">Social media promotion</Link>
+                        </li>
+                        <li>
+                          <Link href="/digital-marketing-benefits.php">Investment in marketing</Link>
                         </li>
                       </div>
                       <div className="col-sm-6">
                         <li>
-                          <a href="service-details.html">POS software</a>
+                          <Link href="/logo-design-company-chennai">Logo Designing</Link>
                         </li>
                         <li>
-                          <a href="service-details.html">SEO</a>
+                          <Link href="/seo-company-chennai">SEO</Link>
                         </li>
                         <li>
-                          <a href="service-details.html">Lead Generation</a>
+                          <Link href="/social-media-optimization">Social Media Optimization</Link>
                         </li>
                         <li>
-                          <a href="service-details.html">Email Marketing</a>
+                          <Link href="/social-media-marketing-chennai">Social Media Promotion</Link>
                         </li>
                         <li>
-                          <a href="service-details.html">Google PPC</a>
+                          <Link href="/email-marketing-chennai">Email Marketing</Link>
+                        </li>
+                        <li>
+                          <Link href="/lead-generation-chennai">Lead Generation</Link>
+                        </li>
+                        <li>
+                          <Link href="/market-research-analysis-chennai.php">Market Research And Analysis</Link>
                         </li>
                       </div>
                     </div>
                   </ul>
                 </div>
-                <div className="footer-links">
-                  <h3>Company</h3>
-                  <ul>
-                    <div className="row">
-                      <div className="col-sm-6">
-                        <li>
-                          <a href="blog.html">Home</a>
-                        </li>
-                        <li>
-                          <a href="about.html">IBSS Designer</a>
-                        </li>
-                        <li>
-                          <a href="partner.html">Services</a>
-                        </li>
-                        <li>
-                          <a href="career.html">Website Development</a>
-                        </li>
-                        <li>
-                          <a href="event.html">Testmonial</a>
-                        </li>
-                      </div>
-                      <div className="col-sm-6">
-                        <li>
-                          <a href="team.html">Contact</a>
-                        </li>
-                        <li>
-                          <a href="team.html">Career</a>
-                        </li>
-                        <li>
-                          <a href="team.html">Blog</a>
-                        </li>
-                        <li>
-                          <a href="team.html">Business-interact</a>
-                        </li>
-                        <li>
-                          <a href="team.html">Social-Media</a>
-                        </li>
-                      </div>
-                    </div>
-                  </ul>
-                </div>
-                {/* <div className="footer-links">
-                  <h3>Product</h3>
-                  <ul>
-                    <li>
-                      <a href="case-studie.html">Case Studies </a>
-                    </li>
-                    <li>
-                      <a href="pricing.html">Our Pricing</a>
-                    </li>
-                    <li>
-                      <a href="feature.html">Features</a>
-                    </li>
-                    <li>
-                      <a href="overview.html">Overview</a>
-                    </li>
-                    <li>
-                      <a href="new-release.html">New Releases</a>
-                    </li>
-                    <li>
-                      <a href="solution.html">Solutions</a>
-                    </li>
-                  </ul>
-                </div> */}
-                {/* <div className="footer-links">
-                  <h3>Our Fields</h3>
-                  <ul>
-                    <li>
-                      <a href="our-field-details.html">Healthcare</a>
-                    </li>
-                    <li>
-                      <a href="our-field-details.html">Banks</a>
-                    </li>
-                    <li>
-                      <a href="our-field-details.html">Logistics</a>
-                    </li>
-                    <li>
-                      <a href="our-field-details.html">Supermarkets</a>
-                    </li>
-                    <li>
-                      <a href="our-field-details.html">Industries</a>
-                    </li>
-                    <li>
-                      <a href="our-field-details.html">Hotels</a>
-                    </li>
-                  </ul>
-                </div>
-                <div className="footer-links">
-                  <h3>Legal</h3>
-                  <ul>
-                    <li>
-                      <a href="#">Licenses</a>
-                    </li>
-                    <li>
-                      <a href="#">Settings</a>
-                    </li>
-                    <li>
-                      <a href="#">Cookies</a>
-                    </li>
-                    <li>
-                      <a href="#">Document</a>
-                    </li>
-                    <li>
-                      <a href="#">Terms</a>
-                    </li>
-                    <li>
-                      <a href="#">Privacy</a>
-                    </li>
-                  </ul>
-                </div> */}
-              </div>
 
-              {/* <div className="footer-contact-info">
-                <div className="footer-contact-info-item">
-                  <h4>Phone</h4>
-                  <p>
-                    <a href="tel:+1-455-1482-236">+1-455-1482-236</a>
-                    <br />
-                    <a href="tel:+1-938-740-75556">+1-938-740-7555</a>
-                  </p>
+                <div className="footer-links">
+                 <h3>Company</h3>
+                  <ul>
+                    <div className="row">
+                      <div className="col-sm-6">
+                        <li>
+                          <Link href="/">Home</Link>
+                        </li>
+                        <li>
+                          <Link href="/IBSS-Designer">IBSS Designer</Link>
+                        </li>
+                        <li>
+                          <Link href="/web-design-company-chennai">Who We Are</Link>
+                        </li>
+                        <li>
+                          <Link href="/website-design-company-chennai">What We do</Link>
+                        </li>
+                        <li>
+                          <Link href="/affordable-web-design-company">Our Team</Link>
+                        </li>
+                        <li>
+                          <Link href="/good-web-design-company-in-chennai">Website Application</Link>
+                        </li>
+                        <li>
+                          <Link href="/small-business-digital-marketing-strategies">Small business</Link>
+                        </li>
+                      </div>
+                      <div className="col-sm-6">
+                        <li>
+                          <Link href="/How-much-does-a-website-design-cost">Website Package</Link>
+                        </li>
+                        <li>
+                          <Link href="/google-adwords-company-chennai">Google PPC</Link>
+                        </li>
+                        <li>
+                          <Link href="/print-solution-chennai">Print Solution</Link>
+                        </li>
+                        <li>
+                          <Link href="/portfolio">Portfolio</Link>
+                        </li>
+                        <li>
+                          <Link href="/blog">Blog</Link>
+                        </li>
+                        <li>
+                          <Link href="/career">Career</Link>
+                        </li>
+                        <li>
+                          <Link href="/contact">Contact</Link>
+                        </li>
+                      </div>
+                    </div>
+                  </ul>
                 </div>
-                <div className="footer-contact-info-item">
-                  <h4>Mail</h4>
-                  <p>
-                    <a href="mailto:bluebase@mail.com">bluebase@mail.com</a>
-                    <br />
-                    <a href="mailto:mandrodio@mail.com">mandrodio@mail.com</a>
-                  </p>
-                </div>
-              </div> */}
+              </div>
             </div>
           </div>
         </div>
@@ -283,23 +237,58 @@ const Footer = () => {
             <div className="custom-row d-flex align-items-center justify-content-between">
               <ul className="social-links d-flex align-items-center">
                 <li>
-                  <a href="#">
+                  <a
+                    href="https://wa.me/+919500069794"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="WhatsApp"
+                    title="WhatsApp"
+                  >
+                    <i className="la la-whatsapp"></i>
+                  </a>
+                </li>
+                <li>
+                  <a
+                    href="https://www.facebook.com/IBSS-355735254839937/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="Facebook"
+                    title="Facebook"
+                  >
                     <i className="iconoir-facebook"></i>
                   </a>
                 </li>
                 <li>
-                  <a href="#">
+                  <a
+                    href="https://x.com/RanjithImpress"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="Twitter"
+                    title="Twitter"
+                  >
                     <i className="iconoir-twitter"></i>
                   </a>
                 </li>
                 <li>
-                  <a href="#">
-                    <i className="iconoir-instagram"></i>
+                  <a
+                    href="https://www.linkedin.com/company/impressbss-designer/posts/?feedView=all"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="LinkedIn"
+                    title="LinkedIn"
+                  >
+                    <i className="iconoir-linkedin"></i>
                   </a>
                 </li>
                 <li>
-                  <a href="#">
-                    <i className="iconoir-linkedin"></i>
+                  <a
+                    href="https://in.pinterest.com/ranjithimpress/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="Pinterest"
+                    title="Pinterest"
+                  >
+                    <i className="iconoir-pinterest"></i>
                   </a>
                 </li>
               </ul>

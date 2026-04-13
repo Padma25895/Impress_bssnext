@@ -29,7 +29,7 @@ const logodesign = () => {
                   grab the attention of people. A Logo portrays the strength of
                   your brand and becomes the identity of your business.
                 </p>
-                <a href="contact.html" className="theme-btn">
+                <a href="/contact" className="theme-btn">
                   Contact us and get a free quote
                 </a>
               </div>

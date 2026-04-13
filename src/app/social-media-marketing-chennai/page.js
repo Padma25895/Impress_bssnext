@@ -21,7 +21,7 @@ const socialmediamarketing = () => {
                                 enhances site visibility, usability and likability by 
                                 integration with social tools and application.
                             </p>
-                            <a href="contact.html" className="theme-btn">Book an appointment now</a>
+                            <a href="/contact" className="theme-btn">Book an appointment now</a>
                         </div>
                     </div>
                 </div>
@@ -206,7 +206,7 @@ const socialmediamarketing = () => {
                             you as well. We have been working with Indian as well as foreign clients and have impressed
                             them with our work. Contact us and become our client. We are just a few clicks away.</p>
                     </div>
-                    <a href="contact.html" className="theme-btn">Book an appointment now</a>
+                    <a href="/contact" className="theme-btn">Book an appointment now</a>
 
                 </div>
             </div>

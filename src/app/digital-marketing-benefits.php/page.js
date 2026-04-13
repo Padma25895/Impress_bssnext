@@ -25,7 +25,7 @@ const digitalmarketingbenefits = () => {
                                 you need to think about meeting new customers and retaining customers.Meeting new
                                 customers in an industry can be a huge asset to them.
                             </p>
-                            <a href="contact.html" class="theme-btn">Book an appointment now</a>
+                            <a href="/contact" class="theme-btn">Book an appointment now</a>
                         </div>
                     </div>
                 </div>

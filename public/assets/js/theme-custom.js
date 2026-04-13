@@ -29,24 +29,7 @@
 	})
 
 
-	// Testimonial Slider
-	if ($('.testimonial-slider').length) {
-		const swiper = new Swiper('.testimonial-slider', {
-			// Optional parameters
-			loop: true,
-			spaceBetween: 30,
-
-			// Navigation arrows
-			navigation: {
-				nextEl: '.swiper-button-next',
-				prevEl: '.swiper-button-prev',
-			},
-			speed: 800, 
-			easing: 'easeOutQuad',
-		});
-	}
-
-	
+	// Testimonial slider is initialized via React Swiper (see src/app/page.js).
 
 	// Project Slider
 	if ($('.project-slider').length) {

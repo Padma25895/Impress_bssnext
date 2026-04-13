@@ -18,7 +18,7 @@ const socialmediaoptimization = () => {
                             <h5 className="section-subtitle">SOCIAL MEDIA OPTIMIZATION</h5>
                             <h2 className="section-title fade-in">Social Media Optimization Company in Chennai</h2>
 <p>Social Media Optimization (SMO) is the practice of strategically managing your online presence across social media platforms by creating engaging content, optimizing profiles, and utilizing relevant keywords to increase brand visibility and reach a wider audience. </p>
-                            <a href="contact.html" className="theme-btn">Book an appointment now</a>
+                            <a href="/contact" className="theme-btn">Book an appointment now</a>
                         </div>
                     </div>
                 </div>
@@ -227,7 +227,7 @@ const socialmediaoptimization = () => {
                             you as well. We have been working with Indian as well as foreign clients and have impressed
                             them with our work. Contact us and become our client. We are just a few clicks away.</p>
                     </div>
-                    <a href="contact.html" className="theme-btn">Book an appointment now</a>
+                    <a href="/contact" className="theme-btn">Book an appointment now</a>
 
                 </div>
             </div>

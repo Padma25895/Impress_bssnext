@@ -14,6 +14,12 @@
     --yellow_color: #FFD600;
 }
 
+@media (max-width: 767px) {
+    #social_side_links {
+        display: none;
+    }
+}
+
 @media (max-width: 1920px) {
     .hero-section-wrap:not(.hero-home2) .hero-section-content-wrap {
         padding-top: 100px;
@@ -422,10 +428,10 @@
         letter-spacing: -2px;
     }
     .project-item .project-item-inner h2 {
-        font-size: 18px;
+        font-size: 14px;
         line-height: 20px;
         background: rgb(29, 141, 205,.87);
-        padding: 10px 20px;
+        padding: 7px 16px;
         border-radius: 15px;
         letter-spacing: 2px;
     }
@@ -1294,7 +1300,6 @@
     }
     .contact-area .contact-infos .contact-info h3,
     .contact-area .contact-experience ul li h1 span,
-    .testimonial-item p,
     .about-timeline .about-timeline-item .number,
     .about-area .about-timeline .about-timeline-item h3,
     .service-card h3 {
@@ -1571,9 +1576,10 @@
     .news-item .news-item-body ul li i,
     .feature-area .feature-content ul li i, 
     .sticky-news .news-content ul li i {
-        width: 14px;
-        height: 14px;
-        line-height: 14px;
+                width: 16px;
+        padding: 3px;
+        height: 16px;
+        line-height: 11px;
         /* font-size: 10px; */
     }
     .sticky-news .news-content p {

@@ -21,7 +21,7 @@ const mobileapp = () => {
                                 UBER, PAYTM, and FLIPKART - you know well about these companies. They have growing
                                 customers each day. Do you know what is the secret of their success?
                             </p>
-                            <a href="contact.html" class="theme-btn">Book an appointment now</a>
+                            <a href="/contact" class="theme-btn">Book an appointment now</a>
                         </div>
                     </div>
                 </div>
@@ -377,7 +377,7 @@ const mobileapp = () => {
                             them with our work. Contact us and become our client. We are just a few clicks away.
                         </p>
                     </div>
-                    <a href="contact.html" class="theme-btn">Book an appointment now</a>
+                    <a href="/contact" class="theme-btn">Book an appointment now</a>
                 </div>
             </div>
         </section>

@@ -115,7 +115,7 @@ export default function Home() {
 
                 <div className="bottom-content d-flex">
                   <a
-                    href="team.html"
+                    href="/contact"
                     className="our-expert-team-box simple-shadow bounce-in delay-2"
                   >
                     <div className="our-expert-team-box-inner d-flex align-items-center">
@@ -209,7 +209,7 @@ export default function Home() {
                   <h1 className="section-title">How we do</h1>
                   <p>Save time and money with our powerful method.</p>
                 </div>
-                <a href="how-we-do.html" className="theme-btn">
+                <a href="/website-design-company-chennai" className="theme-btn">
                   Learn More
                   <i className="iconoir-arrow-up-right"></i>
                 </a>
@@ -327,7 +327,7 @@ export default function Home() {
                   className="service-icon"
                 />
                 <h3>
-                  <a href="service-details.html">Web development</a>
+                  <a href="/web-development-company-chennai">Web development</a>
                 </h3>
                 <p>
                   A business's website serves as a valuable representation of
@@ -344,7 +344,7 @@ export default function Home() {
                   className="service-icon"
                 />
                 <h3>
-                  <a href="service-details.html">Software Development</a>
+                  <a href="/software-development-company-chennai">Software Development</a>
                 </h3>
                 <p>
                   Our team of skilled code developers specializes in providing
@@ -356,7 +356,7 @@ export default function Home() {
               {/* <div className="service-card simple-shadow">
                             <img src="/assets/imgs/service-icon-3.svg"
                                 alt="Service Icon" className="service-icon" />
-                            <h3><a href="service-details.html">CRM
+                            <h3><a href="/software-development-company-chennai">CRM
                                     Solutions</a></h3>
                             <p>We enhance customer experiences for success.</p>
                         </div> */}
@@ -367,7 +367,7 @@ export default function Home() {
                   className="service-icon"
                 />
                 <h3>
-                  <a href="service-details.html">
+                  <a href="/seo-company-chennai">
                     SEO (search engine Optimization)
                   </a>
                 </h3>
@@ -387,7 +387,7 @@ export default function Home() {
                   className="service-icon"
                 />
                 <h3>
-                  <a href="service-details.html">
+                  <a href="/domain-hosting-registration-chennai">
                     Domain & Hosting Registration
                   </a>
                 </h3>
@@ -523,7 +523,7 @@ export default function Home() {
                           design, create, deploy, and maintain software
                           applications and systems.
                         </p>
-                        <a href="#" className="theme-btn">
+                        <a href="/web-design-services-in-chennai" className="theme-btn">
                           <i className="iconoir-arrow-up-right"></i>
                         </a>
                       </div>
@@ -563,7 +563,7 @@ export default function Home() {
                           design, create, deploy, and maintain software
                           applications and systems.
                         </p>
-                        <a href="#" className="theme-btn">
+                        <a href="/web-development-company-chennai" className="theme-btn">
                           <i className="iconoir-arrow-up-right"></i>
                         </a>
                       </div>
@@ -603,7 +603,7 @@ export default function Home() {
                           design, create, deploy, and maintain software
                           applications and systems.
                         </p>
-                        <a href="#" className="theme-btn">
+                        <a href="/logo-design-company-chennai" className="theme-btn">
                           <i className="iconoir-arrow-up-right"></i>
                         </a>
                       </div>
@@ -643,7 +643,7 @@ export default function Home() {
                           design, create, deploy, and maintain software
                           applications and systems.
                         </p>
-                        <a href="#" className="theme-btn">
+                        <a href="/seo-company-chennai" className="theme-btn">
                           <i className="iconoir-arrow-up-right"></i>
                         </a>
                       </div>
@@ -683,7 +683,7 @@ export default function Home() {
                           design, create, deploy, and maintain software
                           applications and systems.
                         </p>
-                        <a href="#" className="theme-btn">
+                        <a href="/mobile-app-development-chennai" className="theme-btn">
                           <i className="iconoir-arrow-up-right"></i>
                         </a>
                       </div>
@@ -1012,7 +1012,7 @@ export default function Home() {
                       <div className="project-item">
                         <div className="project-item-inner">
                           <h2>
-                            <a href="portfolio-details.html">
+                            <a href="/portfolio">
                               Visit Website Now
                             </a>
                           </h2>
@@ -1024,7 +1024,7 @@ export default function Home() {
                       <div className="project-item">
                         <div className="project-item-inner">
                           <h2>
-                            <a href="portfolio-details.html">
+                            <a href="/portfolio">
                               Visit Website Now
                             </a>
                           </h2>
@@ -1036,7 +1036,7 @@ export default function Home() {
                       <div className="project-item">
                         <div className="project-item-inner">
                           <h2>
-                            <a href="portfolio-details.html">
+                            <a href="/portfolio">
                               Visit Website Now
                             </a>
                           </h2>
@@ -1048,7 +1048,7 @@ export default function Home() {
                       <div className="project-item">
                         <div className="project-item-inner">
                           <h2>
-                            <a href="portfolio-details.html">
+                            <a href="/portfolio">
                               Visit Website Now
                             </a>
                           </h2>
@@ -1060,7 +1060,7 @@ export default function Home() {
                       <div className="project-item">
                         <div className="project-item-inner">
                           <h2>
-                            <a href="portfolio-details.html">
+                            <a href="/portfolio">
                               Visit Website Now
                             </a>
                           </h2>
@@ -1072,7 +1072,7 @@ export default function Home() {
                       <div className="project-item">
                         <div className="project-item-inner">
                           <h2>
-                            <a href="portfolio-details.html">
+                            <a href="/portfolio">
                               Visit Website Now
                             </a>
                           </h2>
@@ -1087,7 +1087,7 @@ export default function Home() {
             </div>
           </div>
         </section>
-        <section className="news-area">
+        <section className="news-area pd80">
           <div className="custom-container">
             <div className="section-header d-flex align-items-end justify-content-between">
               <div className="left">
@@ -1111,7 +1111,7 @@ export default function Home() {
                   Static website
                 </h5>
                 <h1 className="section-title">
-                  <a href="blog-details.html">Static website</a>
+                  <a href="/blog">Static website</a>
                 </h1>
                 <ul>
                   <li>
@@ -1148,7 +1148,7 @@ export default function Home() {
                     portfolios.
                   </li>
                 </ul>
-                {/* <a href="blog-details.html" className="theme-btn">
+                {/* <a href="/blog" className="theme-btn">
                                 <i className="iconoir-arrow-up-right"></i>
                             </a> */}
               </div>
@@ -1157,7 +1157,7 @@ export default function Home() {
                   Dynamic website
                 </h5>
                 <h1 className="section-title">
-                  <a href="blog-details.html">Dynamic website</a>
+                  <a href="/blog">Dynamic website</a>
                 </h1>
                 <ul>
                   <li>
@@ -1193,7 +1193,7 @@ export default function Home() {
                     website.
                   </li>
                 </ul>
-                {/* <a href="blog-details.html" className="theme-btn">
+                {/* <a href="/blog" className="theme-btn">
                                 <i className="iconoir-arrow-up-right"></i>
                             </a> */}
               </div>
@@ -1204,7 +1204,7 @@ export default function Home() {
                   E-Commerce website
                 </h5>
                 <h1 className="section-title">
-                  <a href="blog-details.html">E-Commerce website</a>
+                  <a href="/blog">E-Commerce website</a>
                 </h1>
                 <ul>
                   <li>
@@ -1313,15 +1313,15 @@ export default function Home() {
               </div>
             </div>
 
-            <div className="news-items d-flex align-items-start">
-              <div className="news-item card-h">
+            <div className="news-items newspagee d-flex align-items-start">
+              <div className="news-item card-h w-80">
                 {/* <div className="news-img-box">
                 <img src="/assets/imgs/dynamic.png" alt="News" />
               </div> */}
                 <div className="news-item-body">
                   <h5 className="section-subtitle">WEBSITE REDESIGN</h5>
                   <h1 className="section-title">
-                    <a href="blog-details.html">Website redesign:</a>
+                    <a href="/blog">Website redesign:</a>
                   </h1>
                   <ul>
                     <li>
@@ -1383,19 +1383,19 @@ export default function Home() {
                       attract visitors.
                     </li>
                   </ul>
-                  <a href="blog-details.html" className="theme-btn">
+                  <a href="/blog" className="theme-btn">
                     <i className="iconoir-arrow-up-right"></i>
                   </a>
                 </div>
               </div>
-              <div className="news-item card-h">
+              <div className="news-item card-h w-20">
                 {/* <div className="news-img-box">
                 <img src="/assets/imgs/news-3.jpg" alt="News" />
               </div> */}
                 <div className="news-item-body">
                   <h5 className="section-subtitle">WEBSITE MAINTENANCE</h5>
                   <h1 className="section-title">
-                    <a href="blog-details.html">Website Maintenance</a>
+                    <a href="/blog">Website Maintenance</a>
                   </h1>
                   <ul>
                     <li>
@@ -1414,7 +1414,7 @@ export default function Home() {
                       transfer to your company
                     </li>
                   </ul>
-                  <a href="blog-details.html" className="theme-btn">
+                  <a href="/blog" className="theme-btn">
                     <i className="iconoir-arrow-up-right"></i>
                   </a>
                 </div>
@@ -1477,7 +1477,7 @@ export default function Home() {
             </div>
           </div>
         </section>
-        <section className="contact-area">
+        <section className="contact-area pd80">
           <div className="custom-container">
             <div className="custom-row">
               <div className="contact-form-wrap">

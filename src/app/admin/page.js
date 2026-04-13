@@ -5,25 +5,49 @@ import Link from 'next/link'
 
 export default function AdminDashboard() {
   const [stats, setStats] = useState({
-    contacts: 0,
+    portfolio: 0,
     blog: 0,
-    news: 0,
-    careers: 0
+    banner: 0,
   })
   const [loading, setLoading] = useState(true)
 
   useEffect(() => {
-    fetchStats()
-  }, [])
+    const fetchStats = async () => {
+      try {
+        const results = await Promise.allSettled([
+  fetch('/api/banner', { credentials: "include" }).then(res => res.json()),
+  fetch('/api/web_portfolio', { credentials: "include" }).then(res => res.json()),
+  fetch('/api/logo', { credentials: "include" }).then(res => res.json()),
+  fetch('/api/blog', { credentials: "include" }).then(res => res.json())
+]);
 
-  const fetchStats = async () => {
-    setLoading(false)
-  }
+        const [bannerResult, webPortfolioResult, logoPortfolioResult, blogResult] = results;
+
+        const bannerCount = bannerResult.status === 'fulfilled' ? bannerResult.value.items?.length || 0 : 0;
+        const webPortfolioCount = webPortfolioResult.status === 'fulfilled' ? webPortfolioResult.value.items?.length || 0 : 0;
+        const logoPortfolioCount = logoPortfolioResult.status === 'fulfilled' ? logoPortfolioResult.value.items?.length || 0 : 0;
+        const blogCount = blogResult.status === 'fulfilled' ? blogResult.value.total || 0 : 0;
+
+        setStats({
+          banner: bannerCount,
+          portfolio: webPortfolioCount + logoPortfolioCount,
+          blog: blogCount,
+        });
+
+      } catch (error) {
+        console.error("Failed to fetch stats:", error);
+      } finally {
+        setLoading(false);
+      }
+    };
+
+    fetchStats();
+  }, [])
 
   const statCards = [
     {
       title: 'Portfolio',
-      count: stats.contacts,
+      count: stats.portfolio,
       icon: '📬',
       color: '#667eea',
       href: '/admin/portfolio'
@@ -37,7 +61,7 @@ export default function AdminDashboard() {
     },
     {
       title: 'Banner',
-      count: stats.news,
+      count: stats.banner,
       icon: '📰',
       color: '#ed8936',
       href: '/admin/banner'

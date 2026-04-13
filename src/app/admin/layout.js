@@ -15,9 +15,25 @@ export default function AdminLayout({ children }) {
     setLoading(false)
   }, [router])
 
+  // const handleLogout = async () => {
+  //   router.push('/login')
+  // }
+
   const handleLogout = async () => {
-    router.push('/login')
-  }
+    try {
+      const res = await fetch("/api/auth/logout", {
+        method: "POST",
+      });
+
+      if (res.ok) {
+        // Force a refresh to the login page
+        router.push("/login");
+        router.refresh(); 
+      }
+    } catch (error) {
+      console.error("Logout failed", error);
+    }
+  };
 
   if (loading) {
     return (
